@@ -1,3 +1,3 @@
 # Springboot Demo
 
-Demo project for GitHub Actions
+Demo project for GitHub Actions.
