@@ -1,1 +1,3 @@
-This is a sample
+# Springboot Demo
+
+Demo project for GitHub Actions
