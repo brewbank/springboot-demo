@@ -1,0 +1,13 @@
+name: Application Build
+
+on:
+  push:
+    branches: [main]
+
+  workflow_dispatch:
+
+jobs:
+  java-build:
+    uses: brewbank/shared-pipeline/.github/workflows/shared-pipeline.yml@main
+    with:
+      build-tool: gradle

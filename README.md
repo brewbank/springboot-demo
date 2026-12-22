@@ -1,4 +1,4 @@
 # Springboot Demo
 
 Demo project for GitHub Actions.
-Springboot Gradle project
+Spring Boot Gradle project
