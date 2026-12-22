@@ -9,7 +9,8 @@ on:
 jobs:
   app-build:
     uses: brewbank/shared-pipeline/.github/workflows/shared-pipeline.yml@main
-
+    with:
+      build-tool: gradle
     secrets:
       REGISTRY_USER: ${{ secrets.REGISTRY_USER }}
       REGISTRY_TOKEN: ${{ secrets.REGISTRY_TOKEN }}
